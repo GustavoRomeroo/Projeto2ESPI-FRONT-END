@@ -1,0 +1,50 @@
+*{
+    margin:0; /* Remove os espaços externos -> 10px é esquerda e direita e 20px é de cima para baixo*/
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background:transparent;
+}
+
+#container{
+    display:flex;
+    flex-direction:column;
+    gap: 10px;
+    padding:10px;
+}
+
+#conteudo-principal{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    width:100%;
+}
+header{
+    background:goldenrod;
+    text-align:center;
+    padding:20px;
+}
+
+.conteudo{
+    background:purple;
+    color:whitw;
+    text-align:center;
+    padding:100px;
+}
+
+.conteudo article{
+    display:flex;
+    flex-direction:column;
+}
+
+aside{
+    flex:1; /*Faz com que o aside ocupe menos espaço*/
+    background:lightgreen;
+    padding;20px;
+}
+footer {
+    background:yellow;
+    padding:40px;
+    text-align:center;
+}
